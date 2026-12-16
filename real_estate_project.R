@@ -1,6 +1,6 @@
 # ==============================================
 # EAS-508 Project#1 - Real Estate Valuation
-# Nuzhat Khan (50742084), Aiza Naeem (50700189), and Purigi Subramanyam Sai Kumar (50744617)
+# Aiza Naeem 
 # ==============================================
 
 
