@@ -1,6 +1,6 @@
 # ==============================================
 # EAS-508 Project#1 - Real Estate Valuation
-# Aiza Naeem 
+# Aiza Naeem, Nuzhat Khan, Subramanyam Purigi
 # ==============================================
 
 
