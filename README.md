@@ -85,17 +85,18 @@ The [Real Estate Valuation dataset](https://archive.ics.uci.edu/dataset/477/real
 | File | Contents |
 |---|---|
 | `real_estate_project.R` | Full R code: cleaning, exploration, CV, all 10 models |
-| `Real_Estate_Analysis.pdf` | Written analysis and conclusions |
+| `Real estate valuation data set.xlsx` | The dataset (from the UCI Machine Learning Repository) |
+| `Real_Estate_Analysis.pdf` / `.docx` | Written analysis and conclusions |
 | `cv_bar.png`, `gam_curves.png`, `rf_importance.png` | Plots used in the report |
 
 ## How to run
 
-1. Download the dataset from the [UCI page](https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set) and place `Real estate valuation data set.xlsx` in the same folder as the script.
+1. Download or clone this repository. The dataset is already included, in the same folder as the script.
 2. Install the packages once:
    ```r
    install.packages(c("readxl", "glmnet", "gam", "randomForest", "gbm"))
    ```
-3. In RStudio: **Session → Set Working Directory → To Source File Location**, then run the whole script (**Ctrl + Alt + R**). It takes about 5 minutes because of LOOCV.
+3. In RStudio: **Session → Set Working Directory → To Source File Location**, then run the whole script (**Ctrl + Alt + R**). It takes about 5 to 10 minutes because of LOOCV.
 
 Random forest and boosting involve randomness, so their numbers may differ slightly from run to run.
 
